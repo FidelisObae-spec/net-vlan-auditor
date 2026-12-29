@@ -1,0 +1,10 @@
+# SYNTHETIC SAMPLE DATA - invented switchports for this repo, not a real network
+device,port,mode,access_vlan,native_vlan,allowed_vlans,voice_vlan,status
+CORE-SW1,Gi1/0/1,trunk,,999,10;20;30,,up
+CORE-SW1,Gi1/0/2,access,10,,,,up
+CORE-SW1,Gi1/0/3,access,99,,,,up
+DIST-SW1,Gi0/1,trunk,,1,1;10;20,,up
+DIST-SW1,Gi0/2,access,20,,,20,up
+DIST-SW1,Gi0/3,access,30,,,30,up
+EDGE-SW1,Gi0/1,access,40,,,,admin-down
+EDGE-SW1,Gi0/1,access,40,,,,up
